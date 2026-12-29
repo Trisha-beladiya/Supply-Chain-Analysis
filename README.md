@@ -98,3 +98,7 @@ This project demonstrates practical data analysis skills, including data cleanin
 - Analyze factors contributing to late deliveries.
 - Develop delivery time prediction models.
 - Explore advanced supply chain optimization techniques.
+
+**Dataset Source:** [DataCo Smart Supply Chain Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+
+Note: Original and cleaned datasets are not included because of their large file sizes.
