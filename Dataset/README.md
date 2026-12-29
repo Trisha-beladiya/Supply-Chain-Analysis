@@ -23,3 +23,11 @@ The dataset was used for:
 The original and cleaned dataset files are not uploaded to this repository because of their large file sizes.
 
 The dataset can be obtained from its original source on Kaggle.
+
+### Dataset Source
+
+The original dataset is available on Kaggle:
+
+**[DataCo Smart Supply Chain Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)**
+
+Source: Kaggle
